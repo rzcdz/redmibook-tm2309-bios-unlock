@@ -34,7 +34,11 @@
 - **电源菜单（Power）** —— 原本完全隐藏，含 11 项唤醒设置
 - **Advanced 菜单** —— 原本无入口，含 `PCH-IO Configuration` 等
 - `PCH-IO Configuration` → **`State After G3`** —— 通电自动开机的开关
+  
 
+<img width="1706" height="1280" alt="1" src="https://github.com/user-attachments/assets/d15995e2-347b-4a57-9be6-02b782242318" />
+<img width="1706" height="1280" alt="2" src="https://github.com/user-attachments/assets/f602f16a-6e59-433a-8e8a-671c852ea064" />
+<img width="1706" height="1280" alt="3" src="https://github.com/user-attachments/assets/fc2dbf6b-6c20-4274-97af-102f23a3683a" />
 <img width="1609" height="1279" alt="mmexport1795186258091" src="https://github.com/user-attachments/assets/ef27e446-2e43-4d91-a856-c4d341919cab" />
 
 
